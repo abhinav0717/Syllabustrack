@@ -1,0 +1,4 @@
+node_modules
+.env
+dist
+echo "node_modules`n.env`ndist" > .gitignore
